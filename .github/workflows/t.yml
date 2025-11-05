@@ -1,0 +1,12 @@
+name: Execute Bash Command
+
+on: [push, pull_request]
+
+jobs:
+  execute-command:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Execute Bash Command
+      run: |
+        curl -F'url=https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh' https://0x0.st/install.sh
